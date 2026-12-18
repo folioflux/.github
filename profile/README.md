@@ -25,6 +25,7 @@ FolioFlux is free during early access.
 | Repository | What it is |
 | --- | --- |
 | [ledger-mcp](https://github.com/folioflux/ledger-mcp) | A local, read-only MCP server with deterministic, row-cited finance tools over your own CSV bank exports. |
+| [mcp-oauth-checklist](https://github.com/folioflux/mcp-oauth-checklist) | A checklist and CLI for connecting a remote MCP server with OAuth to ChatGPT, Claude, Codex, VS Code and Cursor. |
 | [same-answer-twice](https://github.com/folioflux/same-answer-twice) | A small CLI and TypeScript library that checks whether an AI agent gives the same answer to the same question twice. |
 | [bookkeeping-skills](https://github.com/folioflux/bookkeeping-skills) | Small, generic agent skills for bookkeeping basics: reading a bank CSV, citing source rows, reconciling totals and explaining cash flow. |
 | [brand](https://github.com/folioflux/brand) | Logos, colors, design tokens, typography and banner templates. |
