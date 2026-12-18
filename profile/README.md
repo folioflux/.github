@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://www.folioflux.com/?utm_source=github&utm_medium=org_profile"><strong>Website</strong></a>
   ·
-  <a href="https://www.folioflux.com/#join"><strong>Join early access</strong></a>
+  <a href="https://www.folioflux.com/pricing?utm_source=github&utm_medium=org_profile"><strong>Pricing</strong></a>
   ·
   <a href="https://www.linkedin.com/company/folioflux">LinkedIn</a>
   ·
@@ -16,9 +16,9 @@
 
 ### What we're building
 
-FolioFlux is an AI finance workspace for freelancers, small teams and their accountants. Bring your bank and card exports and get a ledger you can verify, where every figure opens the rows behind it. The engine does the math, the AI explains it.
+FolioFlux is an AI finance workspace for freelancers paid in more than one currency. Bring your bank and card exports and get one report across every currency, where every figure opens the rows behind it. The engine does the math, the AI explains it.
 
-FolioFlux is free during early access.
+You can start free; Pro is the paid plan.
 
 ### Open source
 
